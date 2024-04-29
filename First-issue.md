@@ -6,7 +6,7 @@ For example, in the table given under this paragraph, the last column in the 3rd
 
 The fix we introduced is the following: Make the 2-dim array X always have the right number of columns. We fill up the empty columns in the array and this way the second dimension of the array always has the right amount of elements. This fix leads to correct results in case of one or multiple columns missing. We also implemented a test with jest, following the contribution guidelines, and added it to our pull request.
 
-
+In the screenshot below you can see the input, then the result after the fix, and as last the result before the fix:
 ![Screenshot from 2024-04-29 19-10-46](https://github.com/iuliaaai/prettier/assets/159020370/ef41fb3d-98a8-4941-a5f5-a30f2851b6b0)
 
 The source code which needed to be changed was `src/language-markdown/print/table.js` and more specific the function `printTable`.
