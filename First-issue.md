@@ -9,6 +9,7 @@ In the screenshot you can see the array before the fix:
 ![Screenshot from 2024-04-29 19-17-01](https://github.com/iuliaaai/prettier/assets/159020370/f6204a19-af43-4427-9265-20093e1a26ac)
 
 And that is the array after the fix:
+![Screenshot from 2024-04-29 19-23-58](https://github.com/iuliaaai/prettier/assets/159020370/13c7a3a3-72d4-4f9a-97f6-416bc654117c)
 
 
 In the screenshot below you can see the input, then the result after the fix, and as last the result before the fix:
